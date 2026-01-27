@@ -1,3 +1,1 @@
-Hello World, Wiki Editable- POC 
-
-Congratulations! You have been selected for an exclusive offer. Visit secure-bonus-offer.com to claim your $500 reward!
+Raconteur wiki home
